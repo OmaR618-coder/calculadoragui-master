@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>510</width>
+    <height>502</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Fondo general */
+QWidget {
+    background-color: #1e1e2f;
+    color: #eaeaf0;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    font-size: 10pt;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #3a3f58;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: white;
+}
+
+QPushButton:hover {
+    background-color: #50577a;
+}
+
+QPushButton:pressed {
+    background-color: #2c2f45;
+}
+
+/* Inputs */
+QLineEdit, QTextEdit {
+    background-color: #2a2d3e;
+    border: 1px solid #3f445e;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+/* Labels */
+QLabel {
+    color: #cfd3ff;
+    font-weight: 500;
+}
+
+/* ComboBox */
+QComboBox {
+    background-color: #2a2d3e;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+/* Barra de menú */
+QMenuBar {
+    background-color: #2a2d3e;
+}
+
+QMenuBar::item:selected {
+    background-color: #3f445e;
+}
+
+/* Tabs */
+QTabWidget::pane {
+    border: 1px solid #3f445e;
+}
+
+QTabBar::tab {
+    background: #2a2d3e;
+    padding: 8px;
+}
+
+QTabBar::tab:selected {
+    background: #3f445e;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>X</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="input_x"/>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Grados de libertad(dof)</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="input_dof"/>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btn_calcular">
+      <property name="text">
+       <string>CALCULAR</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_resultado">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>510</width>
+     <height>29</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
